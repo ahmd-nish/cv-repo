@@ -1,0 +1,96 @@
+%-------------------------------------------------------------------------------
+% SECTION TITLE
+%-------------------------------------------------------------------------------
+\cvsection{Work Experience}
+
+
+%-------------------------------------------------------------------------------
+% CONTENT
+%-------------------------------------------------------------------------------
+\begin{cventries}
+
+%---------------------------------------------------------
+    \cventry
+    {WireApps Ltd} % Organisation
+    {Senior AI Agent Engineer} % Job title
+    {Remote} % Location
+    {Jul 2025 - Present} % Date(s)
+    {
+      \begin{cvitems} % Description(s) of tasks/responsibilities)
+          \item Built an end-to-end \textbf{AI Interview Analysis} agent for a multi-tenant ATS, orchestrating LLM candidate evaluation via the \textbf{Anthropic Claude Agent SDK} and a custom \textbf{MCP server}, with self-hosted \textbf{Nango.dev} OAuth (Microsoft Teams / Google Meet) and an async \textbf{BullMQ} pipeline parsing DOCX/PDF/VTT/TXT transcripts (NestJS, Next.js 15, PostgreSQL/Prisma, Redis, AWS S3).
+          \item Architected a \textbf{Tax Classification \& HTS Code} automation platform --- a \textbf{multi-agent LLM pipeline} (GPT-4o, Azure OpenAI, Claude, Pydantic-AI) with \textbf{RAG} over PostgreSQL/Redis, structured outputs, tool/function calling, and chain-of-thought reasoning --- reaching \textbf{>90\%} accuracy while cutting officer workload \textbf{90\%} and customer wait time \textbf{70\%}.
+          \item Developed an AI-powered \textbf{Bill of Quantities (BOQ)} generation system with a dual-mode mapping engine (rule-based keyword/regex/fuzzy + GPT-4 via \textbf{Pydantic-AI}, schema-validated outputs) across 9 system types; used batched inference and automatic fallback to \textbf{cut API cost and guarantee uptime}, backed by a KB ingestion pipeline (Azure Blob, \textbf{FAISS}, \textbf{Neo4j}, LangChain).
+          \item Engineered document-understanding workflows --- OCR (\textbf{Tesseract}), layout-aware PDF parsing (\textbf{PyMuPDF}, \textbf{pdfplumber}), chunking, and semantic retrieval --- and \textbf{pgvector} pipelines ensuring consistent, explainable classification behavior.
+          \item Implemented human-in-the-loop verification with real-time \textbf{SSE streaming} to React 19 / Next.js 15 front ends; deployed via async \textbf{FastAPI} (Python 3.11), \textbf{Docker}, and \textbf{GitHub Actions} CI/CD on Azure/AWS with structured logging, regression tests, \textbf{Alembic} migrations, and eval-driven tuning.
+          \item Mentoring \textbf{2 junior engineers} and contributing to the \textbf{internal AI internship program}, guiding trainees in LLM integration, prompt engineering, and modern MLOps workflows.
+          \vspace{0.5em} % Adjust the gap size here
+          \item \textbf{Technical Skills:} Claude Agent SDK, MCP, OpenAI / Azure OpenAI, LangChain, Pydantic-AI, RAG, pgvector, FAISS, Neo4j, BullMQ, FastAPI, NestJS, PostgreSQL/Prisma, Redis, Docker, GitHub Actions, Azure, AWS, React / Next.js
+          \item \textbf{Soft Skills:} Technical ownership, mentoring, remote collaboration, problem-solving, knowledge sharing, Agile teamwork
+      \end{cvitems}
+    }
+
+    
+\vspace{1em}  % Adds white space (adjust the value as needed)
+
+
+  \cventry
+    {Drifting Desk - Germany} % Organisation
+    {AI Engineer} % Job title
+    {Remote} % Location
+    {Sept 2024 - Jul 2025} % Date(s)
+    {
+        \begin{cvitems} % Description(s) of tasks/responsibilities)
+          \item Contributed in designing and led development of a \textbf{robust, award-winning ESG} data platform and reporting application for banks, combining \textbf{PDF OCR tools}, \textbf{transformer embeddings}, and \textbf{LLMs} to process unstructured financial documents. The system stores semantic vectors in \textbf{ChromaDB} and \textbf{MongoDB} to enable advanced analytics and semantic search, and was honored with the \textbf{‘Best ESG Innovation’ award} at the \textbf{World ESG Summit 2025 (Saudi Arabia)} for its transformative impact on AI-driven sustainability and ESG 2.0 practices.
+          \item \textbf{Kafka}-powered, \textbf{event-driven} competitor-analysis system using \textbf{LLM-based OCR}, \textbf{computer vision}, \textbf{web scraping}, and \textbf{multi-modal AI}, achieving a \textbf{90\%} reduction in manual pricing-intelligence effort.
+          \item Built \textbf{modular microservices} integrating \textbf{LLMs}, \textbf{NLP}, and \textbf{multi-modal AI} to automate ESG checklists, compliance reports, and data-driven chatbot experiences within an asynchronous \textbf{event-driven framework}.
+          \item Self-hosted open-source \textbf{LLMs} (\textbf{LLaMA 3.3}, \textbf{LLaMA 3.2 Vision}, \textbf{DeepSeek-R1}, \textbf{Gemma 3 12B}) via \textbf{Ollama} and \textbf{Hugging Face} on a \textbf{Kubernetes} cluster, exposing models with \textbf{Kube DNS} and \textbf{Kafka} for distributed inference and \textbf{GPU scheduling}.
+          \item Enabled secure, collaborative workflows through \textbf{Vibe Coding} with \textbf{Claude Desktop} and \textbf{MCP} servers; leveraged \textbf{GitHub Copilot} to accelerate consistent, high-quality code delivery.
+          \item Led and mentored two interns on \textbf{prompt design} and \textbf{LLM integration}; ran code reviews and knowledge-sharing sessions.
+          \item Collaborated in an \textbf{Agile Scrum} environment, contributing to \textbf{sprint planning}, \textbf{daily stand-ups}, \textbf{retrospectives}, and continuous-improvement initiatives across distributed teams.
+          \vspace{0.5em} % Adjust the gap size here
+          \item \textbf{Technical Skills:} Kafka, Kubernetes, GitLab CI/CD, Podman, Python, Flask, LLM-based OCR, Claude Desktop, Computer Vision, Multi-modal AI, NLP, Web Scraping, MongoDB, ChromaDB, PDF OCR Tools, Transformer Embeddings, GPU Slicing, Ollama, Hugging Face
+          \item \textbf{Soft Skills:} Technical leadership, mentoring, Agile, effective communication, problem-solving, adaptability, continuous learning
+        \end{cvitems}
+    }
+\vspace{1em}  % Adds white space (adjust the value as needed)
+
+
+\cventry
+    {Innodata} % Organisation
+    {Software Engineer - AI} % Job title
+    {Colombo, Sri Lanka} % Location
+    {Feb 2024 - Aug 2024} % Date(s)
+    {
+      \begin{cvitems} % Description(s) of tasks/responsibilities)
+          \item Developed an automated \textbf{ETL pipeline} with \textbf{Apache NiFi} as the backbone for \textbf{scientific-article} data extraction, preprocessing, and transformation, integrating \textbf{Python}, \textbf{Shell scripting}, \textbf{BeautifulSoup}, \textbf{Selenium}, and \textbf{PostgreSQL} for large-scale data collection and storage.      
+          \item Contributed to a high-accuracy \textbf{PDF → XML} conversion application using \textbf{Python}, \textbf{NLP}, and \textbf{LLMs}, automating medical-article conversion and reducing manual effort by \textbf{73 \%}.
+          \item Built a \textbf{Python} toolchain for \textbf{JSON → XML} conversion with \textbf{XSL} styling and enhanced \textbf{PDF → XML} workflows, improving user efficiency by\textbf{50 \%}.
+          \item Implemented a module that \textbf{analyzes reference sections} in research papers and \textbf{verifies conversion fidelity}—ensuring seamless continuations across \textbf{page} and \textbf{column breaks} using \textbf{regex matching}, \textbf{sequence alignment}, \textbf{Levenshtein distance}, \textbf{Named-Entity Recognition (NER)}, \textbf{sentence boundary detection}, and \textbf{Semantical understanding} for robust NLP validation.
+          \vspace{0.5em} % Adjust the gap size here
+          \item \textbf{Technical Skills:} Apache NiFi, Python, Shell scripting, BeautifulSoup, Selenium, PostgreSQL, NLP, LLM, XSL, ETL pipelines
+          \item \textbf{Soft Skills:} Automation development, accuracy improvement, workflow enhancement, team collaboration
+        \end{cvitems}
+    }
+\vspace{1em}  % Adds white space (adjust the value as needed)
+
+\cventry
+    {Zone 24x7} % Organisation and Location
+    {Trainee Machine Learning Engineer} % Job title
+    {Colombo, Sri Lanka} % Location
+    {Jan 2023 - Aug 2023} % Date(s)
+    {
+      \begin{cvitems}
+          \item Built a \textbf{video processing pipeline} for CCTV footage using \textbf{GStreamer} (real-time ingestion) and \textbf{TensorRT}/\textbf{OpenVINO} (optimized deep-learning inference); processed metadata stored in \textbf{PostgreSQL}.
+          \item Developed an internal \textbf{RTSP → HLS} conversion pipeline to embed video streams in \textbf{Power BI} dashboards, enabling real-time insights and interactive analytics.
+          \item Integrated \textbf{Kafka} for efficient, real-time \textbf{CVAP} alert communication across workstations.
+          \item Enhanced CVAP’s head-gear detection with \textbf{YOLOv5}, \textbf{YOLOv7}, and \textbf{YOLOv8}, boosting accuracy by \textbf{7 \%}; further optimized performance with \textbf{ONNX} and \textbf{OpenVINO}.
+          \item Analyzed and optimized CV models for edge devices such as \textbf{Jetson Xavier} using \textbf{TensorRT}, \textbf{ONNX-GPU}, and \textbf{CUDA} to increase both accuracy and FPS.
+          \item Built a \textbf{planogram-compliance} MVP for retail image analysis with \textbf{React}, \textbf{FastAPI}, \textbf{Django}, \textbf{PostgreSQL}, \textbf{YOLO}, \textbf{OpenCV}, and \textbf{PyTorch}.
+          \vspace{0.5em} % Adjust the gap size here
+          \item \textbf{Technical Skills:} TensorRT, OpenVINO, PostgreSQL, RTSP/HLS streaming, Kafka, YOLOv5/v7/v8, ONNX, CUDA, React, FastAPI, Django, OpenCV, PyTorch, Power BI
+          \item \textbf{Soft Skills:} Real-time system development, optimization, teamwork, analytical problem solving, cross-functional collaboration
+        \end{cvitems}
+    }
+
+
+\end{cventries}
